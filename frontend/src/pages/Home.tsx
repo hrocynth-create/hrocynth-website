@@ -42,7 +42,7 @@ export default function Home() {
           >
             <span className="intro-symbol-ring intro-symbol-ring--outer" aria-hidden="true"/>
             <span className="intro-symbol-ring intro-symbol-ring--inner" aria-hidden="true"/>
-            <img className="intro-symbol-image" src="/assets/brand/hrocynth-symbol-light.jpg" alt="HROCYNTH symbol"/>
+            <img className="intro-symbol-image" src="/assets/brand/hrocynth-symbol-transparent.png" alt="HROCYNTH symbol"/>
           </motion.div>
         </Reveal>
         <Reveal delay={.1}><div><span className="eyebrow">THE HROCYNTH PERSPECTIVE</span><h2>Vision creates possibility.<br/><em>Execution creates impact.</em></h2><p className="lead">{company.purpose}</p><p>We combine strategic insight, advanced technologies and human ingenuity to help businesses reimagine possibilities, unlock growth and achieve enduring success in an ever-evolving world.</p><Link className="text-link" to="/about">Discover who we are <ArrowRight size={17}/></Link></div></Reveal>
