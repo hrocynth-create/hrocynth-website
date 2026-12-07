@@ -1,6 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://www.hrocynth.com/</loc>
   </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/about</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/leadership</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/solutions</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/industries</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/innovation</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/ventures</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/government</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/global-approach</loc>
+  </url>
+
+  <url>
+    <loc>https://www.hrocynth.com/contact</loc>
+  </url>
+
 </urlset>
