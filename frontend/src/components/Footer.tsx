@@ -14,7 +14,7 @@ export default function Footer() {
         </div>
         <div className="footer-col"><h4>Explore</h4><Link to="/about">About HROCYNTH</Link><Link to="/leadership">Leadership</Link><Link to="/ventures">Ventures</Link><Link to="/government">Government</Link></div>
         <div className="footer-col"><h4>Capabilities</h4><Link to="/solutions">Our Solutions</Link><Link to="/industries">Industries</Link><Link to="/innovation">Innovation & AI</Link><Link to="/global-approach">Global Approach</Link></div>
-        <div className="footer-col"><h4>Connect</h4><Link to="/contact">Contact Us <ArrowUpRight size={14}/></Link><a href="mailto:hello@hrocynth.com"><Mail size={14}/> Business Enquiries</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={14}/> LinkedIn</a><span><Globe2 size={14}/> Creating Intelligent Futures</span></div>
+        <div className="footer-col"><h4>Connect</h4><Link to="/contact">Contact Us <ArrowUpRight size={14}/></Link><a href="mailto:hello@hrocynth.com"><Mail size={14}/> Business Enquiries</a><a href="https://www.linkedin.com/company/145568528/" target="_blank" rel="noreferrer"><Linkedin size={14}/> LinkedIn</a><span><Globe2 size={14}/> Creating Intelligent Futures</span></div>
       </div>
       <div className="container footer-bottom">
         <span>© {new Date().getFullYear()} HROCYNTH. All Rights Reserved.</span>
